@@ -1,0 +1,1 @@
+https://stackoverflow.com/questions/26702119/installing-tkinter-on-ubuntu-14-04
